@@ -33,7 +33,7 @@ impl Present {
 }
 
 fn main() -> Result<(), Box<dyn Error>> {
-    println!("Day ay 2: I Was Told There Would Be No Math");
+    println!("Day 2: I Was Told There Would Be No Math");
 
     let input = fs::read_to_string(format!("{}/d2.txt", INPUT_DIR).as_str())?;
 
